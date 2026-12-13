@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/i18n.ts","./src/main.tsx","./src/types.ts","./src/components/buyersearchpanel.tsx","./src/components/clustermappanel.tsx","./src/components/ingestionpanel.tsx","./src/components/sosstatusstepper.tsx","./src/components/supplierdeskpanel.tsx"],"version":"5.9.3"}
